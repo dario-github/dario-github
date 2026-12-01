@@ -9,9 +9,25 @@ I'm **Dario Zhang**, an AI platform lead in Beijing with 8 years in AI. I starte
 - Now lead an AI production platform: multi-model image and video orchestration, model routing and failover. It went live in production within 3 months.
 - My code is written by a team of AI agents. I design the system, split the work and review what comes back.
 
-**Side projects:** [agent-self-evolution](https://github.com/dario-github/agent-self-evolution) · [biomorphic-memory](https://github.com/dario-github/biomorphic-memory) · [nous](https://github.com/dario-github/nous) · [claude-guard](https://github.com/dario-github/claude-guard)
-
 **Education:** B.S. in Mathematics, Tongji University
+
+## Pinned Projects
+
+| Project | Focus | License / Status |
+|---|---|---|
+| [nous](https://github.com/dario-github/nous) | Four-layer ontology & deterministic Datalog runtime safety gate for AI agents (with Layer 2.5 objective predicates) | Open Source |
+| [agent-harness-kit](https://github.com/dario-github/agent-harness-kit) | Cross-tool `AGENTS.md` / `CLAUDE.md` rules, Claude & Codex adapters, and production-tested CLI safety hooks | Apache-2.0 (Core) |
+| [biomorphic-memory](https://github.com/dario-github/biomorphic-memory) | Spreading-activation and utility-decay semantic graph memory for long-running agents | Open Source |
+| [agent-self-evolution](https://github.com/dario-github/agent-self-evolution) | Automated evaluation, controlled ablation testing, and feedback-driven agent improvement | Open Source |
+| [a-share-screener](https://github.com/dario-github/a-share-screener) | GATED-8 research framework and five-dimension scoring package for quantitative screening | Open Source |
+
+> **Core vs. Enhanced:** Public **Core** repositories are Apache-2.0 and built to run standalone out of the box; a private **Enhanced** suite (multi-provider quota & cost routing, unattended watchdog, multi-viewport visual QA gate, release-safety rails, and custom team onboarding) is available for production teams and consulting engagements.
+
+## Contact
+
+- Website: [dariolink.com](https://www.dariolink.com)
+- Email: [zdclink@gmail.com](mailto:zdclink@gmail.com)
+- LinkedIn: [linkedin.com/in/dariozhang](https://www.linkedin.com/in/dariozhang)
 
 ## Skills
 
