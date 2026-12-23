@@ -17,7 +17,7 @@ I trained in mathematics and started out in algorithms. Since 2018 I have worked
 | Project | What it does | Self-tested results and features |
 |---|---|---|
 | [causal-discovery](https://github.com/dario-github/causal-discovery) | Python toolkit for local non-Gaussian causal discovery (Local-NG-CD), rewritten from MATLAB. From a project with Prof. Kun Zhang's team at CMU | Command line and Python API |
-| [nous](https://github.com/dario-github/nous) | Four-layer safety check before an agent acts: rule reasoning, fast filter, LLM semantic judgment, deterministic verification | AgentDojo, 629 cases: 95.9% security, 75.0% utility |
+| [nous](https://github.com/dario-github/nous) | Four-layer safety check before an agent acts: rule reasoning, fast filter, LLM semantic judgment, deterministic verification | 60 hijacking scenarios: verification raised detection from 43.3% to 93.3% |
 | [biomorphic-memory](https://github.com/dario-github/biomorphic-memory) | Long-term memory for agents, with graph retrieval and dynamic decay | LongMemEval, one component at a time: 78.6% → 84.2% → 87.1% |
 | [agent-self-evolution](https://github.com/dario-github/agent-self-evolution) | Regression tests for AI systems, with ablations and automatic rollback when scores drop | Fixed set of 30 tasks, 5 dimensions |
 | [agent-harness-kit](https://github.com/dario-github/agent-harness-kit) | Rule templates and guard hooks for coding agents, for Claude Code and Codex | Blocks swallowed errors, direct pushes to main, and unchecked overwrites of live scripts |
