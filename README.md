@@ -2,7 +2,7 @@
 
 **Head of Product & Engineering, AI Platform** · Beijing
 
-[Website](https://www.dariolink.com/en) · [中文主页](https://www.dariolink.com/zh) · [LinkedIn](https://www.linkedin.com/in/dongcheng-dario-z-033637a0) · [zdclink@gmail.com](mailto:zdclink@gmail.com)
+[Website](https://www.dariolink.com/en) · [Research](https://www.dariolink.com/en/research) · [Writing](https://www.dariolink.com/en/writing) · [中文主页](https://www.dariolink.com/zh) · [LinkedIn](https://www.linkedin.com/in/dongcheng-dario-z-033637a0) · [zdclink@gmail.com](mailto:zdclink@gmail.com)
 
 I trained in mathematics and started out in algorithms. Since 2018 I have worked on pretrained language models, financial knowledge graphs and causal discovery, then on AI platforms and LLM agents. At two listed companies I took an AI platform from zero to production, owning both product and engineering.
 
@@ -21,7 +21,7 @@ I trained in mathematics and started out in algorithms. Since 2018 I have worked
 | [biomorphic-memory](https://github.com/dario-github/biomorphic-memory) | Long-term memory for agents, with graph retrieval and dynamic decay | LongMemEval, one component at a time: 78.6% → 84.2% → 87.1% |
 | [agent-self-evolution](https://github.com/dario-github/agent-self-evolution) | Regression tests for AI systems, with ablations and automatic rollback when scores drop | Fixed set of 30 tasks, 5 dimensions |
 | [agent-harness-kit](https://github.com/dario-github/agent-harness-kit) | Rule templates and guard hooks for coding agents, for Claude Code and Codex | Blocks swallowed errors, direct pushes to main, and unchecked overwrites of live scripts |
-| [dariolink.com](https://github.com/dario-github/dariolink.com) | Source of my résumé site: one page typeset like a paper for people, plain text for their AI assistants | Next.js, Chinese and English |
+| [dariolink.com](https://github.com/dario-github/dariolink.com) | Source of my website: introduction, research and articles, typeset like a paper, with a plain-text résumé for AI assistants | Next.js, Chinese and English |
 
 ## Background
 
